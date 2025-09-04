@@ -1,0 +1,27 @@
+<?php
+/**
+ * @author Movatech Team
+ * @copyright Copyright (c) 2019 Movatech
+ * @package Movatech_OfferExpires
+ */
+
+$viewModel = $block->getData('view_model');
+
+if ($viewModel->isView()):
+
+?>
+<style type="text/css" xml="space"><!--
+    #offer_expire_block {
+    <?php
+        echo $viewModel->getStyle();
+    ?>
+    }
+--></style>
+
+
+<div  id="offer_expire_block">
+    <?php
+        echo $viewModel->getBlockHtml();
+    ?>
+</div>
+<?php endif;?>

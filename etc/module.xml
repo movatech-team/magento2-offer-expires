@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author Movatech Team
+ * @copyright Copyright (c) 2019 Movatech
+ * @package Movatech_OfferExpires
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="Movatech_OfferExpires" setup_version="1.0.0"/>
+</config>

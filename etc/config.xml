@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author Movatech Team
+ * @copyright Copyright (c) 2019 Movatech
+ * @package Movatech_OfferExpires
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <mm_offer_expires>
+            <general>
+                <enabled>1</enabled>
+                <template><![CDATA[<div class="movatech-offer-expires">Hurry up! Only {days} days left to avail this offer!</div>]]></template>
+                <style><![CDATA[.movatech-offer-expires { color: green; font-weight: bold; font-size: 1.2em; }]]></style>
+            </general>
+        </mm_offer_expires>
+    </default>
+    
+</config>
